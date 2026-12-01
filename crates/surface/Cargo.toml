@@ -8,8 +8,8 @@ repository.workspace = true
 
 [dependencies]
 config.workspace = true
-dprint-core = { version = "0.71.0", default-features = false }
-dprint-plugin-markdown = "0.28.2"
+dprint-core = { version = "0.78.0", default-features = false }
+dprint-plugin-markdown = "0.29.0"
 serde_json = "1.0.151"
 tempfile = "3.27.0"
 thiserror = "2"
